@@ -11,6 +11,14 @@ Este projeto consiste em uma aplicação interativa desenvolvida em Python para 
 
 ---
 
+## Sumário
+- [Experimentos](#experimentos)
+- [Tecnologias](#principais-tecnologias)
+- [Como Executar](#como-executar)
+- [Licença](#licença)
+
+---
+
 ## Experimentos
 
 A aplicação reúne quatro experimentos probabilísticos independentes, cada um encapsulado em seus próprios módulos de simulação e de visualização:
