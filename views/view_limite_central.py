@@ -13,14 +13,15 @@ def histograma(teste_amostral: int, teste_replicacoes: int, lam: float, semente:
     print(f"Media amostral: {medias_amostrais}")
     print(f"Media teórica: {media_teorica}")
 
-    with open('tables/limite_central/resultados.csv', 'w') as ficheiro:
-        anota = csv.writer(ficheiro)
-        anota.writerow(['Media amostral', 'Media teórica'])
-        anota.writerow([medias_amostrais, media_teorica])
+    with open('tables/limite_central/resultados.csv', 'a', newline='') as arquivo:
+        linha = csv.writer(arquivo)
+        if arquivo.tell() == 0:
+            linha.writerow(['Media amostral', 'Media teórica'])
+        linha.writerow([medias_amostrais, media_teorica])
 
     _, ax = plt.subplots(figsize=(8, 6))
-    ax.hist(medias, bins=20, density=True, rwidth=0.85, alpha=0.5, color="blue", label="empírico")
-    ax.plot(x, normal, color="tab:red", linewidth=2, label="teórico")
+    ax.hist(medias, bins=20, density=True, rwidth=0.85, alpha=0.5, color="blue", label="Empírico")
+    ax.plot(x, normal, color="red", linewidth=2, label="Teórico")
     ax.set_title('Distribuição das Médias Amostrais')
     ax.set_xlabel('Média Amostral')
     ax.set_ylabel('Densidade de Probabilidade')
