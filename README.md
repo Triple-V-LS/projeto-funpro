@@ -34,8 +34,8 @@ Demonstra empiricamente que a distribuição das médias de amostras aleatórias
 ### 3. Ruína do Apostador
 Modela a evolução do capital de um jogador ao longo de rodadas sucessivas e independentes até atingir uma meta financeira estabelecida ou ir à falência. A simulação recebe como parâmetros o capital inicial, a meta desejada, a probabilidade de vitória em cada rodada ($p$), o número de replicações e a semente (*seed*) de aleatoriedade, comparando a taxa empírica de sucesso com a probabilidade teórica de ruína/vitória.
 
-### 4. [Nome do Experimento 4]
-*[Breve descrição de 2 a 3 linhas sobre o fenômeno modelado pelo quarto integrante, quais parâmetros são solicitados ao usuário e qual métrica teórica é comparada na simulação.]*
+### 4. Integração de Monte Carlo
+Estima numericamente o valor de integrais definidas ($I = \int_{a}^{b} f(x)\,dx$) por meio da geração de amostras aleatórias uniformemente distribuídas no intervalo de integração ($X_i \sim U(a, b)$). Aplicado à função polinomial $f(x) = x^2 + x^3 + 4x$, o experimento permite configurar os limites de integração $[a, b]$, o tamanho da amostra ($n$) e o número de replicações, ilustrando a convergência do estimador empírico pela Lei Forte dos Grandes Números e a normalidade assintótica das estimativas (TCL) em comparação com o valor analítico exato obtido pelo Teorema Fundamental do Cálculo.
 
 ---
 
