@@ -18,6 +18,8 @@ def get_analitica(N):
     return math.comb(N, N // 2) / (2 ** N)
 
 def get_empirica(N: int, M: int):
+    if N % 2 != 0:
+        return 0.0
     qtd_sucessos = 0
     for _ in range(M):
         _, retornou_origem = get_passeio_aleatorio(N)
